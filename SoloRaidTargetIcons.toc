@@ -1,9 +1,8 @@
 ## Interface: 11200
 ## Title: SoloRaidTargetIcons
-## Notes: Use raid target icons through the default Blizzard UI while playing solo. |cffaaaaaa/srti|r for status and mark-cycling.
+## Notes: Use raid target icons through the default Blizzard UI while playing solo (or locally in groups). |cffaaaaaa/srti|r for status, quick-marking, and mark cycling.
 ## Author: refaim (original), community extension
-## Version: 1.2-community
-## OptionalDeps: SuperWoW, !!!ClassicAPI, VanillaHelpers, UnitXP_SP3_Addon
-## Notes-Backend: Needs SuperWoW OR the brues-code nampower fork (v4.6.1+) for solo marking to work at all.
+## Version: 1.3-community
+## OptionalDeps: !!!ClassicAPI
 
 main.lua

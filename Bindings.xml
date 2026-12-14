@@ -1,0 +1,14 @@
+<Bindings>
+	<Binding name="SRTI_NEXT_MARK" header="SOLORAIDTARGETICONS">
+		SoloRaidTargetIcons.CycleMarkedTarget("next");
+	</Binding>
+	<Binding name="SRTI_PREV_MARK">
+		SoloRaidTargetIcons.CycleMarkedTarget("prev");
+	</Binding>
+	<Binding name="SRTI_MARK_NEXT">
+		SoloRaidTargetIcons.MarkUnit(nil, "next");
+	</Binding>
+	<Binding name="SRTI_CLEAR_MARKS">
+		SoloRaidTargetIcons.ClearAllLocalMarks();
+	</Binding>
+</Bindings>
